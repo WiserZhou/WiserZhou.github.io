@@ -128,6 +128,7 @@
   const toggle = $('#motion-toggle');
   if ('IntersectionObserver' in window && clips[0]?.canPlayType('video/mp4')) {
     const visible = new Set();
+    const loading = new WeakSet();
     const connection = navigator.connection;
     let saveData = connection?.saveData;
     function preferStills() {
@@ -135,15 +136,31 @@
       try { return localStorage.getItem('yz-paused') === 'true'; } catch { return false; }
     }
     let paused = preferStills();
+    // Keep each small video in memory after first use. Native looping in WebKit
+    // can restart a streamed MP4 early and request its byte range on every pass.
+    async function loadClip(clip) {
+      loading.add(clip);
+      const url = clip.dataset.src;
+      try {
+        const response = await fetch(url);
+        if (!response.ok) throw new Error('Preview unavailable');
+        clip.src = URL.createObjectURL(await response.blob());
+      } catch {
+        clip.src = url;
+      }
+      loading.delete(clip);
+      sync(clip);
+    }
     function sync(clip) {
       if (paused || document.hidden || !visible.has(clip)) {
         clip.pause();
         return;
       }
       if (!clip.src) {
-        clip.muted = true;
-        clip.src = clip.dataset.src;
+        if (!loading.has(clip)) loadClip(clip);
+        return;
       }
+      if (clip.ended) clip.currentTime = 0;
       clip.play().catch(error => {
         // Some mobile power-saving modes require an explicit play gesture.
         if (error.name === 'NotAllowedError') setPaused(true);
@@ -171,6 +188,8 @@
       }
     }, { threshold, rootMargin: '-60px 0px 0px' });
     clips.forEach(clip => {
+      clip.muted = true;
+      clip.addEventListener('ended', () => sync(clip));
       clip.addEventListener('playing', () => clip.classList.add('ready'));
       clip.addEventListener('error', () => clip.classList.remove('ready'));
       observer.observe(clip);
