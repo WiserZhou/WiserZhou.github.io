@@ -7,7 +7,8 @@
   <meta name="description" content="Yufan Zhou (周雨凡) is a PhD student at the University of Hong Kong and a research intern at Galbot. His research focuses on 3D vision and embodied AI.">
   <meta name="author" content="Yufan Zhou">
   <link rel="canonical" href="https://wiserzhou.github.io/">
-  <link rel="icon" type="image/svg+xml" href="images/mark.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yufan Zhou · Blog" href="/blog/feed.xml">
+  <link rel="icon" type="image/svg+xml" href="/images/mark.svg?v=2">
   <meta property="og:type" content="profile">
   <meta property="og:title" content="Yufan Zhou 周雨凡 · HKU">
   <meta property="og:description" content="3D vision and embodied AI at the University of Hong Kong. Papers, demos, code and research experience.">
@@ -24,9 +25,10 @@
     try { savedTheme = localStorage.getItem('yz-theme'); } catch {}
     root.dataset.theme = savedTheme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
   </script>
-  <link rel="stylesheet" href="assets/css/home.css?v=4">
-  <link rel="stylesheet" href="assets/css/print.css?v=4" media="print">
-  <script defer src="assets/js/home.js?v=3"></script>
+  <link rel="stylesheet" href="/assets/css/home.css?v=5">
+  <link rel="stylesheet" href="/assets/css/print.css?v=5" media="print">
+  <script defer src="/assets/js/site.js?v=1"></script>
+  <script defer src="/assets/js/home.js?v=4"></script>
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -37,6 +39,7 @@
         "alternateName": "周雨凡",
         "url": "https://wiserzhou.github.io/",
         "image": "https://wiserzhou.github.io/images/research/portrait.webp",
+        "email": "mailto:yufanzhou@connect.hku.hk",
         "jobTitle": "PhD student",
         "affiliation": {"@type": "CollegeOrUniversity", "name": "The University of Hong Kong"},
         "worksFor": {"@type": "Organization", "name": "Galbot", "url": "https://www.galbot.com/"},
@@ -55,56 +58,66 @@
   <a class="skip" href="#publications">Skip to publications</a>
   <header class="mast">
     <div class="wrap nav-bar">
-      <a class="brand" href="#top"><img src="images/mark.svg" alt="" width="31" height="31">Yufan Zhou</a>
+      <a class="brand" href="#top" aria-label="Yufan Zhou, home"><img src="/images/mark.svg?v=2" alt="" width="45" height="32"></a>
       <nav id="nav" aria-label="Main">
         <a href="#about" aria-current="location">About</a>
         <a href="#publications">Publications</a>
         <a href="#experience">Experience</a>
         <a href="#honors">Honors</a>
+        <a href="/blog/">Blog</a>
       </nav>
       <button type="button" class="icon-button js-only" id="theme" aria-label="Switch theme">
-        <svg class="moon" aria-hidden="true"><use href="images/icons.svg#moon"/></svg>
-        <svg class="sun" aria-hidden="true"><use href="images/icons.svg#sun"/></svg>
+        <svg class="moon" aria-hidden="true"><use href="/images/icons.svg#moon"/></svg>
+        <svg class="sun" aria-hidden="true"><use href="/images/icons.svg#sun"/></svg>
       </button>
       <button type="button" class="icon-button" id="menu" aria-label="Navigation menu" aria-controls="nav" aria-expanded="false">
-        <svg aria-hidden="true"><use href="images/icons.svg#open"/></svg>
+        <svg aria-hidden="true"><use href="/images/icons.svg#open"/></svg>
       </button>
     </div>
   </header>
-  <main>
+  <main id="main">
     <section id="about" aria-labelledby="name">
       <div class="wrap hero">
         <div class="identity">
           <h1 id="name">Yufan Zhou <span lang="zh-Hans">周雨凡</span></h1>
           <div class="print-focus">3D vision · Embodied AI</div>
-          <p>I’m a PhD student in the School of Computing and Data Science at the
-            <a href="https://www.hku.hk/">University of Hong Kong</a>, advised by <a href="https://difanzou.github.io/">Prof.&nbsp;Difan&nbsp;Zou</a>.
+          <p>I’m a PhD student at the
+            <a href="https://www.hku.hk/">University of Hong&nbsp;Kong</a>, advised by <a href="https://difanzou.github.io/">Prof.&nbsp;Difan&nbsp;Zou</a>.
             <span>I’m also a research intern at <a href="https://www.galbot.com/">Galbot</a>.</span></p>
         </div>
-        <p class="intro" id="research">I work on <strong>3D vision</strong> and <strong>embodied AI</strong>, with a focus on object pose estimation, part-aware 3D generation and action planning from video.</p>
+        <p class="intro" id="research">My research spans <strong>3D vision</strong> and <strong>embodied&nbsp;AI</strong>. I study how to estimate object poses, generate editable 3D objects, and plan actions from video.</p>
         <div class="contacts" role="group" aria-label="Contact and profiles">
-          <a class="cv" href="assets/Yufan-Zhou-CV.pdf?v=4" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="images/icons.svg#paper"/></svg>CV <svg aria-hidden="true" class="arrow"><use href="images/icons.svg#arrow"/></svg></a>
-          <a href="mailto:yfzhou@stu.hit.edu.cn" title="yfzhou@stu.hit.edu.cn"><svg aria-hidden="true"><use href="images/icons.svg#email"/></svg>Email</a>
-          <a href="https://scholar.google.com/citations?user=dNe36RoAAAAJ&amp;hl=en"><svg aria-hidden="true"><use href="images/icons.svg#scholar"/></svg>Google Scholar</a>
-          <a href="https://github.com/WiserZhou"><svg aria-hidden="true"><use href="images/icons.svg#github"/></svg>GitHub</a>
-          <a href="https://orcid.org/0009-0001-2671-1308" aria-label="ORCID" title="ORCID"><svg aria-hidden="true"><use href="images/icons.svg#orcid"/></svg></a>
-          <a href="https://x.com/WZhou72767" aria-label="X, formerly Twitter" title="X"><svg aria-hidden="true"><use href="images/icons.svg#x"/></svg></a>
+          <div class="email">
+            <a href="mailto:yufanzhou@connect.hku.hk">yufanzhou@connect.hku.hk</a>
+            <button class="icon-button js-only" id="copy-email" type="button" aria-label="Copy email address" title="Copy email address">
+              <svg aria-hidden="true"><use href="/images/icons.svg#copy"/></svg>
+            </button>
+            <span role="status"></span>
+          </div>
+          <div class="profiles">
+            <a class="cv" href="assets/Yufan-Zhou-CV.pdf?v=5" target="_blank" rel="noopener">CV <svg aria-hidden="true" class="arrow"><use href="/images/icons.svg#arrow"/></svg></a>
+            <a href="https://scholar.google.com/citations?user=dNe36RoAAAAJ&amp;hl=en">Google Scholar</a>
+            <a href="https://github.com/WiserZhou">GitHub</a>
+            <a href="https://orcid.org/0009-0001-2671-1308">ORCID</a>
+            <a href="https://x.com/WZhou72767" aria-label="X, formerly Twitter">X</a>
+          </div>
         </div>
         <div class="print-contacts">
-          <a href="mailto:yfzhou@stu.hit.edu.cn">yfzhou@stu.hit.edu.cn</a>
+          <a href="mailto:yufanzhou@connect.hku.hk">yufanzhou@connect.hku.hk</a>
           <a href="https://wiserzhou.github.io/">wiserzhou.github.io</a>
           <a href="https://github.com/WiserZhou">GitHub</a>
           <a href="https://scholar.google.com/citations?user=dNe36RoAAAAJ&amp;hl=en">Google Scholar</a>
           <a href="https://orcid.org/0009-0001-2671-1308">ORCID</a>
         </div>
         <div class="portrait">
-          <canvas aria-hidden="true" id="points"></canvas>
           <img alt="Yufan Zhou" src="images/research/portrait.webp" width="800" height="1200" fetchpriority="high">
         </div>
       </div>
     </section>
 
     <div class="wrap">
+      <!-- Recent posts -->
+      <!-- End recent posts -->
       <section id="publications" aria-labelledby="papers-title">
         <div class="section-head" id="news">
           <h2 id="papers-title">Publications</h2>
@@ -115,8 +128,8 @@
               <svg class="pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14" stroke-width="3"/></svg>
             </button>
             <div class="views" role="group" aria-label="Publication layout">
-              <button type="button" data-view="list" title="List view" aria-label="List view" aria-pressed="true"><svg aria-hidden="true"><use href="images/icons.svg#list"/></svg></button>
-              <button type="button" data-view="grid" title="Grid view" aria-label="Grid view" aria-pressed="false"><svg aria-hidden="true"><use href="images/icons.svg#grid"/></svg></button>
+              <button type="button" data-view="list" title="List view" aria-label="List view" aria-pressed="true"><svg aria-hidden="true"><use href="/images/icons.svg#list"/></svg></button>
+              <button type="button" data-view="grid" title="Grid view" aria-label="Grid view" aria-pressed="false"><svg aria-hidden="true"><use href="/images/icons.svg#grid"/></svg></button>
             </div>
           </div>
         </div>
@@ -127,16 +140,16 @@
               <video muted playsinline preload="none" aria-hidden="true" data-src="images/research/vpt.mp4?v=3"></video>
             </a>
             <div class="paper-body">
-              <p class="venue">arXiv 2026 <a href="https://arxiv.org/abs/2612.16380">2612.16380 <svg aria-hidden="true" class="arrow"><use href="images/icons.svg#arrow"/></svg></a></p>
+              <p class="venue">arXiv 2026 <a href="https://arxiv.org/abs/2612.16380">2612.16380 <svg aria-hidden="true" class="arrow"><use href="/images/icons.svg#arrow"/></svg></a></p>
               <h3 id="vpt-title"><a href="vpt-project-page/">Volume Pose Transformer: Ambiguity-Aware Volumetric Correspondence for 6D Pose Estimation</a></h3>
               <p class="authors"><strong>Yufan Zhou</strong>, Yushi&nbsp;Lan, Yongwei&nbsp;Chen, Xudong&nbsp;Xu, Minghan&nbsp;Zhu, Xingang&nbsp;Pan</p>
               <p class="summary">VPT recovers an object’s pose by matching voxels to pixels, even for parts hidden from view.</p>
               <div class="resources">
-                <a href="vpt-project-page/"><svg aria-hidden="true"><use href="images/icons.svg#globe"/></svg>Project</a>
-                <a href="https://arxiv.org/pdf/2612.16380"><svg aria-hidden="true"><use href="images/icons.svg#paper"/></svg>PDF</a>
-                <a href="vpt-project-page/#demo"><svg aria-hidden="true"><use href="images/icons.svg#demo"/></svg>Demo</a>
-                <a href="vpt-project-page/#video"><svg aria-hidden="true"><use href="images/icons.svg#video"/></svg>Video</a>
-                <a id="bib-vpt" class="cite" href="assets/bib/vpt.bib"><svg aria-hidden="true"><use href="images/icons.svg#cite"/></svg>BibTeX</a>
+                <a href="vpt-project-page/">Project</a>
+                <a href="https://arxiv.org/pdf/2612.16380">PDF</a>
+                <a href="vpt-project-page/#demo">Demo</a>
+                <a href="vpt-project-page/#video">Video</a>
+                <a id="bib-vpt" class="cite" href="assets/bib/vpt.bib">BibTeX</a>
               </div>
             </div>
           </article>
@@ -146,16 +159,16 @@
               <video muted playsinline preload="none" aria-hidden="true" data-src="images/research/omnipart.mp4?v=3"></video>
             </a>
             <div class="paper-body">
-              <p class="venue">SIGGRAPH Asia 2025 <a href="https://doi.org/10.1145/3757377.3763872">ACM <svg aria-hidden="true" class="arrow"><use href="images/icons.svg#arrow"/></svg></a></p>
+              <p class="venue">SIGGRAPH Asia 2025 <a href="https://doi.org/10.1145/3757377.3763872">ACM <svg aria-hidden="true" class="arrow"><use href="/images/icons.svg#arrow"/></svg></a></p>
               <h3 id="omnipart-title"><a href="https://arxiv.org/abs/2507.06165">OmniPart: Part-Aware 3D Generation with Semantic Decoupling and Structural Cohesion</a></h3>
               <p class="authors">Yunhan&nbsp;Yang*, <strong>Yufan Zhou*</strong>, Yuan-Chen&nbsp;Guo, Zi-Xin&nbsp;Zou, Yukun&nbsp;Huang, Ying-Tian&nbsp;Liu, Hao&nbsp;Xu, Ding&nbsp;Liang, Yan&#8209;Pei&nbsp;Cao, Xihui&nbsp;Liu</p>
               <p class="summary">OmniPart turns an image into a 3D object whose parts can be moved, replaced or edited individually.</p>
               <div class="resources">
-                <a href="https://omnipart.github.io/"><svg aria-hidden="true"><use href="images/icons.svg#globe"/></svg>Project</a>
-                <a href="https://arxiv.org/pdf/2507.06165"><svg aria-hidden="true"><use href="images/icons.svg#paper"/></svg>PDF</a>
-                <a href="https://github.com/HKU-MMLab/OmniPart"><svg aria-hidden="true"><use href="images/icons.svg#github"/></svg>Code</a>
-                <a href="https://huggingface.co/omnipart/OmniPart"><svg aria-hidden="true"><use href="images/icons.svg#demo"/></svg>Model</a>
-                <a id="bib-omnipart" class="cite" href="assets/bib/omnipart.bib"><svg aria-hidden="true"><use href="images/icons.svg#cite"/></svg>BibTeX</a>
+                <a href="https://omnipart.github.io/">Project</a>
+                <a href="https://arxiv.org/pdf/2507.06165">PDF</a>
+                <a href="https://github.com/HKU-MMLab/OmniPart">Code</a>
+                <a href="https://huggingface.co/omnipart/OmniPart">Model</a>
+                <a id="bib-omnipart" class="cite" href="assets/bib/omnipart.bib">BibTeX</a>
               </div>
             </div>
           </article>
@@ -165,16 +178,16 @@
               <video muted playsinline preload="none" aria-hidden="true" data-src="images/research/mtid.mp4?v=4"></video>
             </a>
             <div class="paper-body">
-              <p class="venue">ICLR 2025 <a href="https://openreview.net/forum?id=HnpDHiItd2">OpenReview <svg aria-hidden="true" class="arrow"><use href="images/icons.svg#arrow"/></svg></a></p>
+              <p class="venue">ICLR 2025 <a href="https://openreview.net/forum?id=HnpDHiItd2">OpenReview <svg aria-hidden="true" class="arrow"><use href="/images/icons.svg#arrow"/></svg></a></p>
               <h3 id="mtid-title"><a href="https://arxiv.org/abs/2507.03393">Masked Temporal Interpolation Diffusion for Procedure Planning in Instructional Videos</a></h3>
               <p class="authors"><strong>Yufan Zhou</strong>, Zhaobo&nbsp;Qi, Lingshuai&nbsp;Lin, Junqi&nbsp;Jing, Tingting&nbsp;Chai, Beichen&nbsp;Zhang, Shuhui&nbsp;Wang, Weigang&nbsp;Zhang</p>
               <p class="summary">Given the start and goal frames of a task, MTID predicts possible sequences of actions between them.</p>
               <div class="resources">
-                <a href="https://yuankjing.github.io/MTID-Project-Page/"><svg aria-hidden="true"><use href="images/icons.svg#globe"/></svg>Project</a>
-                <a href="https://proceedings.iclr.cc/paper_files/paper/2025/file/731ff01ca533403062eaa4ef09608878-Paper-Conference.pdf"><svg aria-hidden="true"><use href="images/icons.svg#paper"/></svg>PDF</a>
-                <a href="https://github.com/WiserZhou/MTID"><svg aria-hidden="true"><use href="images/icons.svg#github"/></svg>Code</a>
-                <a href="https://huggingface.co/datasets/WiserZhou/ProcedurePlanning"><svg aria-hidden="true"><use href="images/icons.svg#data"/></svg>Data</a>
-                <a id="bib-mtid" class="cite" href="assets/bib/mtid.bib"><svg aria-hidden="true"><use href="images/icons.svg#cite"/></svg>BibTeX</a>
+                <a href="https://yuankjing.github.io/MTID-Project-Page/">Project</a>
+                <a href="https://proceedings.iclr.cc/paper_files/paper/2025/file/731ff01ca533403062eaa4ef09608878-Paper-Conference.pdf">PDF</a>
+                <a href="https://github.com/WiserZhou/MTID">Code</a>
+                <a href="https://huggingface.co/datasets/WiserZhou/ProcedurePlanning">Data</a>
+                <a id="bib-mtid" class="cite" href="assets/bib/mtid.bib">BibTeX</a>
               </div>
             </div>
           </article>
@@ -189,11 +202,11 @@
               <p class="authors"><strong>Yufan Zhou*</strong>, Haoyu&nbsp;Shen*, Huan&nbsp;Wang</p>
               <p class="summary">FreeBlend combines features from two concepts, such as a cat and a sports car, without extra training.</p>
               <div class="resources">
-                <a href="https://petershen-csworld.github.io/FreeBlend/"><svg aria-hidden="true"><use href="images/icons.svg#globe"/></svg>Project</a>
-                <a href="https://arxiv.org/pdf/2502.05606"><svg aria-hidden="true"><use href="images/icons.svg#paper"/></svg>PDF</a>
-                <a href="https://github.com/WiserZhou/FreeBlend"><svg aria-hidden="true"><use href="images/icons.svg#github"/></svg>Code</a>
-                <a href="https://openreview.net/forum?id=5pRqu1T6QI">OpenReview <svg aria-hidden="true" class="arrow"><use href="images/icons.svg#arrow"/></svg></a>
-                <a id="bib-freeblend" class="cite" href="assets/bib/freeblend.bib?v=2"><svg aria-hidden="true"><use href="images/icons.svg#cite"/></svg>BibTeX</a>
+                <a href="https://petershen-csworld.github.io/FreeBlend/">Project</a>
+                <a href="https://arxiv.org/pdf/2502.05606">PDF</a>
+                <a href="https://github.com/WiserZhou/FreeBlend">Code</a>
+                <a href="https://openreview.net/forum?id=5pRqu1T6QI">OpenReview </a>
+                <a id="bib-freeblend" class="cite" href="assets/bib/freeblend.bib?v=2">BibTeX</a>
               </div>
             </div>
           </article>
@@ -262,20 +275,20 @@
   </main>
   <footer class="wrap">
     <span>© 2026 Yufan Zhou</span>
-    <a href="mailto:yfzhou@stu.hit.edu.cn">yfzhou@stu.hit.edu.cn</a>
-    <div class="small-profiles"><a href="https://orcid.org/0009-0001-2671-1308">ORCID</a><a href="https://x.com/WZhou72767">X</a></div>
-    <a href="#top">Back to top <svg aria-hidden="true"><use href="images/icons.svg#up"/></svg></a>
+    <a href="mailto:yufanzhou@connect.hku.hk">yufanzhou@connect.hku.hk</a>
+    <a href="/blog/feed.xml">RSS</a>
+    <a href="#top">Back to top <svg aria-hidden="true"><use href="/images/icons.svg#up"/></svg></a>
   </footer>
 
   <dialog id="citation" aria-labelledby="citation-heading">
     <div class="dialog-heading">
       <h2 id="citation-heading">BibTeX</h2>
-      <form method="dialog"><button class="icon-button" aria-label="Close citation" autofocus><svg aria-hidden="true"><use href="images/icons.svg#close"/></svg></button></form>
+      <form method="dialog"><button class="icon-button" aria-label="Close citation" autofocus><svg aria-hidden="true"><use href="/images/icons.svg#close"/></svg></button></form>
     </div>
     <pre tabindex="0"><code></code></pre>
     <div class="dialog-actions">
-      <a download><svg aria-hidden="true"><use href="images/icons.svg#download"/></svg>Download .bib</a>
-      <button type="button" id="copy"><svg aria-hidden="true"><use href="images/icons.svg#copy"/></svg><span aria-live="polite">Copy</span></button>
+      <a download><svg aria-hidden="true"><use href="/images/icons.svg#download"/></svg>Download .bib</a>
+      <button type="button" id="copy"><svg aria-hidden="true"><use href="/images/icons.svg#copy"/></svg><span aria-live="polite">Copy</span></button>
     </div>
   </dialog>
 </body>

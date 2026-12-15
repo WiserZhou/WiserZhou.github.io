@@ -1,13 +1,14 @@
 # Yufan Zhou
 
-[Academic homepage](https://wiserzhou.github.io/) · [Volume Pose Transformer](https://wiserzhou.github.io/vpt-project-page/) · [Paper](https://arxiv.org/abs/2612.16380)
+[Academic homepage](https://wiserzhou.github.io/) · [Blog](https://wiserzhou.github.io/blog/) · [写作指南](docs/blog.md) · [Volume Pose Transformer](https://wiserzhou.github.io/vpt-project-page/) · [Paper](https://arxiv.org/abs/2612.16380)
 
 GitHub Pages serves the root of the `main` branch directly. For a local preview, run `python3 -m http.server 8000 --bind 127.0.0.1` here and visit [localhost](http://127.0.0.1:8000/).
 
-- Edit `index.html` for the profile, publications and experience. Layout and interactions live in `assets/css/home.css` and `assets/js/home.js`.
+- Edit `index.html` for the profile, publications and experience. Layout and interactions live in `assets/css/home.css`, `assets/js/site.js` and `assets/js/home.js`.
+- For the local Markdown editor, use Node.js 22+, run `npm ci` and `npm run write`, then open the local URL printed in the terminal. Only `posts/*.md` is compiled by `npm run build`. Keep drafts and their pictures in the ignored `.drafts/` directory. Run the build when changing shared page elements and commit its output with the sources. See the [writing guide](docs/blog.md).
 - Each paper links to a plain file in `assets/bib/`. The citation dialog, copy button and download all use that file.
 - The publication previews in `images/research/` pair muted MP4 loops with WebP stills. Use the same basename and a 16∶9 frame for both. The page plays visible previews and defaults to stills when visitors prefer reduced motion or use data saving.
-- The print layout in `assets/css/print.css` doubles as a compact CV. To refresh `assets/Yufan-Zhou-CV.pdf`, print the live homepage on A4 with browser headers and footers off. Check the page count and links. The older PDF remains at its original address.
+- The print layout in `assets/css/print.css` doubles as a compact CV. To refresh `assets/Yufan-Zhou-CV.pdf`, print the live homepage on A4 with browser headers and footers off. Check the page count and links. Copy the same PDF to `assets/English_CV.pdf` to keep the legacy link current.
 - Keep `vpt-project-page/` at this path for links in the paper. It includes the static 3D examples, comparison images and videos. Its viewer uses a local Three.js r158 bundle with OrbitControls. The distribution license is beside the bundle.
 - The original AcadHomepage template is credited below. The current site uses `.nojekyll`, so changes to the legacy templates and Markdown pages do not update the live homepage.
 

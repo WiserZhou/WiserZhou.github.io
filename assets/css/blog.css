@@ -1,0 +1,91 @@
+.blog { min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; }
+.blog main { flex: auto; display: grid; }
+.blog .brand { gap: .9rem; font-weight: 570; font-size: 1.05rem; letter-spacing: -.034em; }
+.blog .brand span { border-left: 1px solid var(--rule); padding-left: .9rem; }
+.blog footer { border-top: 1px solid var(--rule); }
+.empty-blog { align-self: center; display: grid; grid-template-columns: 1fr 43%; align-items: center; gap: 6%; padding-block: 4.5rem; }
+.empty-blog img { display: block; width: 100%; height: auto; }
+.blog-lead { font: 425 clamp(1.42rem,2.35vw,1.82rem)/1.35 var(--serif); margin: 1.15rem 0 0; letter-spacing: -.025em; text-wrap: pretty; }
+.notice { margin: 2rem 0 .65rem; font-size: .98rem; color: var(--quiet); text-wrap: pretty; }
+.blog-title, .blog-links, .blog-links a, .subscribe, .byline, .post-end, .more-posts { display: flex; align-items: center; }
+.blog-links, .subscribe { flex-wrap: wrap; gap: 1.6rem; font-size: .93rem; font-weight: 525; }
+.blog-links a, .subscribe { min-height: 2.55rem; gap: .4rem; }
+.subscribe, .post-end a, .byline a { color: var(--accent); }
+.blog-links a:hover, .subscribe:hover, .post-end a:hover, .byline a:hover { text-decoration: underline; text-underline-offset: .2rem; }
+.archive { padding-block: clamp(3rem,6vw,5rem) 5rem; width: min(100%,51rem); justify-self: center; }
+.blog-title, .post-end, .more-posts { justify-content: space-between; }
+.archive h1 { font-size: clamp(3rem,5.7vw,4.2rem); }
+.year { margin-top: 3.5rem; }
+.year h2 { padding-bottom: .85rem; border-bottom: 1px solid var(--ink); font: 475 1.12rem/1.4 var(--mono); letter-spacing: -.03em; }
+
+/* Reading column */
+.blog main { grid-template-columns: minmax(0,1fr); }
+.post { width: min(100%,43rem); justify-self: center; min-width: 0; padding-block: 3.7rem 5rem; }
+.byline, .post-end { gap: 1.4rem; font: .86rem/1.5 var(--mono); color: var(--quiet); }
+.draft { margin-left: auto; }
+.post h1 { font-size: clamp(2.2rem,4.15vw,3.38rem); line-height: 1.11; font-weight: 560; letter-spacing: -.047em; margin: 1.45rem 0 .9rem; text-wrap: pretty; overflow-wrap: anywhere; }
+.tags { color: var(--quiet); font-size: .9rem; }
+.toc { border-block: 1px solid var(--rule); margin-block: 2rem; font-size: .95rem; }
+.toc summary { cursor: pointer; padding-block: .9rem; color: var(--ink); font-weight: 560; }
+.toc ol { padding-left: 1.4rem; margin: 0 0 1.1rem; }
+.toc li + li { margin-top: .4rem; }
+.story { font: 410 1.34rem/1.68 var(--serif); margin-block: 2.3rem 3rem; letter-spacing: -.003em; overflow-wrap: anywhere; }
+.story > * + * { margin-top: 1.23em; }
+.story h2, .story h3, .story h4 { font-family: Inter,system-ui,sans-serif; margin: 2em 0 .7em; font-weight: 565; letter-spacing: -.034em; line-height: 1.3; text-wrap: pretty; }
+.story h2 { font-size: 1.43em; }
+.story h3 { font-size: 1.13em; }
+.story h4 { font-size: 1em; }
+.story :is(h2,h3,h4) + * { margin-top: 0; }
+.story ul { list-style: disc; }
+.story ul, .story ol { padding-left: 1.35em; }
+.story li + li { margin-top: .45em; }
+.story li::marker { color: var(--accent); }
+.story blockquote { margin-inline: 0; padding-left: 1.15em; border-left: 2px solid var(--accent); color: var(--quiet); }
+.story blockquote > * + * { margin-top: .8em; }
+.story img { display: block; max-width: 100%; height: auto; margin-inline: auto; border-radius: 4px; }
+.story p:has(> img:only-child) + p:has(> em:only-child) { color: var(--quiet); font: .88rem/1.65 Inter,system-ui,sans-serif; text-align: center; margin-top: .85rem; }
+.story hr { margin: 2em auto; width: 30%; border: 0; border-top: 1px solid var(--rule); }
+.story table { display: block; overflow-x: auto; border-collapse: collapse; font: .95rem/1.55 Inter, system-ui, sans-serif; margin-inline: auto; }
+.story th, .story td { text-align: left; padding: .55em .9em; border-bottom: 1px solid var(--rule); }
+.story th { background: var(--wash); }
+.story table, .story .katex { overflow-wrap: normal; }
+.story .katex { font-size: 1.05em; }
+.story .katex-display { padding: .4em 0; overflow: auto hidden; }
+.story pre, .story code { font-family: var(--mono); }
+.story :not(pre)>code { padding: .12em .27em; background: var(--wash); font-size: .78em; border-radius: .25rem; }
+.story pre { max-width: 100%; background: var(--wash); overflow-x: auto; padding: 1.25em; font-size: .9rem; line-height: 1.72; border-radius: .35rem; tab-size: 4; }
+.hljs-comment, .hljs-quote { color: var(--quiet); font-style: italic; }
+.hljs-keyword, .hljs-literal, .hljs-built_in, .hljs-tag, .hljs-attr { color: var(--accent); }
+.hljs-name, .hljs-title { color: #6c4692; font-weight: 600; }
+.hljs-number, .hljs-string { color: #086656; }
+[data-theme=dark] :is(.hljs-title,.hljs-name) { color: #dbb5ff; }
+[data-theme=dark] :is(.hljs-number, .hljs-string) { color: #75daca; }
+.post-end { padding-top: 1.8rem; border-top: 1px solid var(--rule); }
+.more-posts { margin-top: 2.5rem; gap: 1rem; align-items: start; }
+.more-posts a { max-width: 48%; overflow-wrap: anywhere; }
+.more-posts small { display: block; color: var(--quiet); font: .8rem/1.8 var(--mono); }
+.more-posts a + a { text-align: right; }
+
+:lang(zh) .post h1 { font-size: clamp(2rem,3.7vw,2.85rem); line-height: 1.37; letter-spacing: .01em; font-weight: 650; }
+:lang(zh) .story { font: 1.1rem/1.98 Inter, "PingFang SC", "Microsoft YaHei", system-ui, sans-serif; letter-spacing: .006em; }
+:lang(zh) .story :is(h2,h3,h4) { letter-spacing: .01em; font-weight: 650; }
+@media (max-width: 775px) {
+  .empty-blog { grid-template-columns: 1fr; gap: 2.6rem; padding-block: 3.25rem; }
+  .empty-blog img { width: min(90%,21rem); justify-self: center; }
+  .blog-links { gap: .35rem 1.3rem; }
+  .notice { margin-top: 1.4rem; }
+  .post { padding-block: 2.6rem; }
+  .story { font-size: 1.22rem; }
+  :lang(zh) .story { font-size: 1.025rem; line-height: 1.89; }
+  .byline { font-size: .8rem; gap: .9rem; }
+}
+@media print {
+  .blog .mast, .blog footer, .skip, .post-end, .more-posts, .toc, .byline a { display: none; }
+  .blog, .blog main { display: block; }
+  :root, :root[data-theme] { color-scheme: light; --paper: white; --ink: black; --text: #24221f; --quiet: #504c48; --rule: #d6d2cb; --wash: #f6f4ef; --accent: #923a23; }
+  .wrap, .post { padding: 0; width: auto; }
+  .story, :lang(zh) .story { font-size: 11pt; line-height: 1.65; }
+  .story h2, .story h3 { break-after: avoid; }
+  .story img, .story pre, .story table { break-inside: avoid; }
+  .story pre { white-space: pre-wrap; font-size: 8.5pt; }
+}
