@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Yufan Zhou 周雨凡 · The University of Hong Kong</title>
-  <meta name="description" content="Yufan Zhou (周雨凡) is a PhD student at HKU studying 3D vision and embodied AI. Explore his work on object pose estimation, 3D generation and action planning.">
+  <meta name="description" content="Yufan Zhou (周雨凡) is a PhD student at the University of Hong Kong and a research intern at Galbot. His research focuses on 3D vision and embodied AI.">
   <meta name="author" content="Yufan Zhou">
   <link rel="canonical" href="https://wiserzhou.github.io/">
   <link rel="icon" type="image/svg+xml" href="images/mark.svg">
@@ -24,8 +24,8 @@
     try { savedTheme = localStorage.getItem('yz-theme'); } catch {}
     root.dataset.theme = savedTheme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
   </script>
-  <link rel="stylesheet" href="assets/css/home.css?v=3">
-  <link rel="stylesheet" href="assets/css/print.css?v=3" media="print">
+  <link rel="stylesheet" href="assets/css/home.css?v=4">
+  <link rel="stylesheet" href="assets/css/print.css?v=4" media="print">
   <script defer src="assets/js/home.js?v=3"></script>
   <script type="application/ld+json">
     {
@@ -39,6 +39,7 @@
         "image": "https://wiserzhou.github.io/images/research/portrait.webp",
         "jobTitle": "PhD student",
         "affiliation": {"@type": "CollegeOrUniversity", "name": "The University of Hong Kong"},
+        "worksFor": {"@type": "Organization", "name": "Galbot", "url": "https://www.galbot.com/"},
         "alumniOf": {"@type": "CollegeOrUniversity", "name": "Harbin Institute of Technology"},
         "sameAs": [
           "https://scholar.google.com/citations?user=dNe36RoAAAAJ",
@@ -77,11 +78,12 @@
           <h1 id="name">Yufan Zhou <span lang="zh-Hans">周雨凡</span></h1>
           <div class="print-focus">3D vision · Embodied AI</div>
           <p>I’m a PhD student in the School of Computing and Data Science at the
-            <a href="https://www.hku.hk/">University of Hong Kong</a>, advised by <a href="https://difanzou.github.io/">Prof.&nbsp;Difan&nbsp;Zou</a>.</p>
+            <a href="https://www.hku.hk/">University of Hong Kong</a>, advised by <a href="https://difanzou.github.io/">Prof.&nbsp;Difan&nbsp;Zou</a>.
+            <span>I’m also a research intern at <a href="https://www.galbot.com/">Galbot</a>.</span></p>
         </div>
         <p class="intro" id="research">I work on <strong>3D vision</strong> and <strong>embodied AI</strong>, with a focus on object pose estimation, part-aware 3D generation and action planning from video.</p>
         <div class="contacts" role="group" aria-label="Contact and profiles">
-          <a class="cv" href="assets/Yufan-Zhou-CV.pdf?v=3" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="images/icons.svg#paper"/></svg>CV <svg aria-hidden="true" class="arrow"><use href="images/icons.svg#arrow"/></svg></a>
+          <a class="cv" href="assets/Yufan-Zhou-CV.pdf?v=4" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="images/icons.svg#paper"/></svg>CV <svg aria-hidden="true" class="arrow"><use href="images/icons.svg#arrow"/></svg></a>
           <a href="mailto:yfzhou@stu.hit.edu.cn" title="yfzhou@stu.hit.edu.cn"><svg aria-hidden="true"><use href="images/icons.svg#email"/></svg>Email</a>
           <a href="https://scholar.google.com/citations?user=dNe36RoAAAAJ&amp;hl=en"><svg aria-hidden="true"><use href="images/icons.svg#scholar"/></svg>Google Scholar</a>
           <a href="https://github.com/WiserZhou"><svg aria-hidden="true"><use href="images/icons.svg#github"/></svg>GitHub</a>
@@ -200,14 +202,14 @@
 
       <section id="experience" class="lower" aria-labelledby="exp-title">
         <h2 id="exp-title">Experience</h2>
-        <div class="columns">
+        <div class="experience-groups">
           <div>
             <h3>Education</h3>
-            <ul>
+            <ul class="columns">
               <li>
                 <span class="date">Sep 2026 – Present</span>
                 <h4>The University of Hong Kong</h4>
-                <p>PhD student in the <a href="https://www.cds.hku.hk/">School of Computing and Data Science</a>, advised by <a href="https://difanzou.github.io/">Difan Zou</a>.</p>
+                <p>PhD student in the <a class="school" href="https://www.cds.hku.hk/">School of Computing and Data Science</a>, advised by <a href="https://difanzou.github.io/">Difan Zou</a>.</p>
               </li>
               <li>
                 <span class="date">Sep 2022 – Jun 2026</span>
@@ -219,11 +221,16 @@
           </div>
           <div>
             <h3>Research internships</h3>
-            <ul>
+            <ul class="columns">
+              <li>
+                <span class="date">Sep 2026 – Present</span>
+                <h4><a href="https://www.galbot.com/">Galbot</a></h4>
+                <p>Supervised by <a href="https://sheldontsui.github.io/">Xudong Xu</a>, <a href="https://ericyi.github.io/">Li Yi</a>, and <a href="https://hughw19.github.io/">He Wang</a>.</p>
+              </li>
               <li>
                 <span class="date">Jul – Oct 2025</span>
                 <h4>MMLab, Nanyang Technological University</h4>
-                <p>3D reconstruction and 6D pose estimation with <a href="https://xingangpan.github.io/">Xingang Pan</a>.</p>
+                <p>3D reconstruction and 6D pose estimation with <a href="https://xingangpan.github.io/">Xingang Pan</a> and <a href="https://minghanz.github.io/">Minghan Zhu</a>.</p>
               </li>
               <li>
                 <span class="date">Mar – Jun 2025</span>
