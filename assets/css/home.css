@@ -108,6 +108,7 @@ nav a[aria-current]::after { content: ""; position: absolute; height: 2px; backg
 h1 { font-size: clamp(3.3rem, 5.3vw, 4.88rem); font-weight: 485; line-height: 1.05; margin-bottom: .82rem; letter-spacing: -.025em; }
 h1 span { display: inline-block; vertical-align: .12em; color: var(--blue); font: .44em/1 "Ma Shan Zheng", "Kaiti SC", KaiTi, serif; letter-spacing: 0; margin-left: .12em; }
 .hero p { text-wrap: pretty; }
+.identity p span { display: inline-block; }
 .identity a { font-weight: 510; }
 .identity a, .lower p a { text-decoration: underline; text-decoration-color: color-mix(in srgb, currentColor 30%, transparent); text-underline-offset: .2em; }
 .identity a:hover, .lower p a:hover { text-decoration-color: currentColor; }
@@ -134,7 +135,7 @@ h1 span { display: inline-block; vertical-align: .12em; color: var(--blue); font
   min-height: 2.35rem;
 }
 .contacts a { color: var(--ink); }
-.contacts a:hover, footer a:hover, h3 a:hover { color: var(--blue); text-decoration: none; }
+.contacts a:hover, footer a:hover, h3 a:hover, h4 a:hover { color: var(--blue); text-decoration: none; }
 .contacts svg { width: 1.3em; height: 1.3em; }
 .contacts .arrow { width: .84em; height: .84em; }
 .contacts .cv, .dialog-actions button { background: var(--ink); color: var(--paper); padding: .12rem .96rem; border-radius: 8px; }
@@ -164,7 +165,7 @@ article { display: grid; grid-template-columns: 30% 1fr; align-items: center; ga
 .venue .oral { background: #fff0df; color: #9a3e08; padding: .2rem .52rem; border: 0; border-radius: 6px; font-weight: 670; }
 [data-theme=dark] .venue .oral { background: #412d23; color: #ffc18e; }
 article h3 { font-size: clamp(1.13rem, 1.65vw, 1.37rem); line-height: 1.32; letter-spacing: -.024em; margin: .42rem 0 .6rem; text-wrap: balance; }
-h3 a { color: inherit; }
+h3 a, h4 a { color: inherit; }
 .authors, .summary { font-size: .925rem; line-height: 1.6; text-wrap: pretty; }
 .authors { color: var(--quiet); }
 .authors strong { font-weight: 660; white-space: nowrap; }
@@ -180,11 +181,15 @@ h3 a { color: inherit; }
 /* Academic background */
 .lower { padding: 3.55rem 0; border-bottom: 1px solid var(--rule); }
 .lower h2 { margin-bottom: 2rem; }
-.columns { display: grid; grid-template-columns: 1fr 1fr; gap: 1.8rem 7%; }
-#experience h3 { font-size: .77rem; text-transform: uppercase; letter-spacing: .095em; color: var(--blue); margin-bottom: 1.1rem; }
-#experience ul { display: grid; gap: 1.45rem; }
+.experience-groups { display: grid; gap: 2.1rem; }
+.columns { display: grid; grid-template-columns: 1fr 1fr; gap: 1.45rem 7%; }
+#experience h3 {
+  font-size: .77rem; text-transform: uppercase; letter-spacing: .095em; color: var(--blue);
+  margin-bottom: 1.15rem; padding-bottom: .58rem; border-bottom: 1px solid var(--rule);
+}
+#experience p a:not(.school) { white-space: nowrap; }
 .date { font-variant-numeric: tabular-nums; font-size: .84rem; font-weight: 510; color: var(--quiet); }
-h4 { font-size: 1.1rem; letter-spacing: -.02em; line-height: 1.4; }
+h4 { font-size: 1.1rem; letter-spacing: -.02em; line-height: 1.4; text-wrap: balance; }
 .lower p, #honors li { font-size: .95rem; line-height: 1.55; }
 .lower p { color: var(--quiet); margin-top: .25em; text-wrap: pretty; }
 #honors ul { display: grid; gap: .82rem; }
@@ -256,7 +261,7 @@ dialog pre {
   h1 { font-size: clamp(2.6rem, 6.4vw, 3.35rem); }
   #points { height: 106%; }
   .resources { gap: 0 1rem; }
-  #experience .columns { grid-template-columns: 1fr; gap: 2.25rem; }
+  .columns { grid-template-columns: 1fr; }
   footer { column-gap: 1rem; }
 }
 @media screen and (max-width: 640px) {
@@ -278,7 +283,7 @@ dialog pre {
   .views { display: none; }
   .paper-tools { margin-left: 0; }
   .identity p { text-wrap: balance; }
-  .papers[data-layout], .columns { grid-template-columns: 1fr; }
+  .papers[data-layout] { grid-template-columns: 1fr; }
   .papers[data-layout] article { display: flex; align-items: stretch; flex-direction: column; gap: 1.2rem; padding-block: 1.7rem; }
   .preview { border-radius: 10px; }
   .venue { font-size: .8rem; gap: .35rem .5rem; }
