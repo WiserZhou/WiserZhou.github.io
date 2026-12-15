@@ -10,7 +10,7 @@
 }
 body { font: 9.3pt/1.4 Inter, sans-serif; }
 header, footer.wrap, .preview, .summary, .portrait, .contacts, .skip,
-.views.js-only, .resources a.cite, .resources svg, .arrow, .identity p, .intro { display: none; }
+.paper-tools.js-only, .resources a.cite, .resources svg, .arrow, .identity p, .intro { display: none; }
 .wrap { width: auto; }
 #about { overflow: visible; }
 .hero { display: flex; align-items: center; justify-content: space-between; gap: 0; padding: 0 0 10pt; }
@@ -39,6 +39,9 @@ article + article { margin-top: 8pt; }
 .papers[data-layout] .paper-body { display: grid; grid-template-columns: 1fr auto; }
 .venue { grid-area: 1/1; font-size: 8.5pt; gap: 0 6pt; }
 .venue a { font-size: 8pt; padding-left: 6pt; }
+:root[data-theme] .venue .oral, .venue .oral { color: var(--blue); background: none; padding: 0; gap: 0; }
+.venue .oral::before { content: "("; }
+.venue .oral::after { content: ")"; }
 .resources { grid-area: 1/2; gap: 10pt; margin: 0; font-size: 8pt; }
 .resources a { min-height: 0; }
 article h3, .authors { grid-column: 1/-1; }

@@ -123,22 +123,65 @@
     timer = setTimeout(() => status.textContent = 'Copy', 2200);
   });
 
-  // Start the research clip on intentional hover. Touch and reduced-motion users see the poster.
-  const preview = $('#vpt .preview');
-  const video = preview.querySelector('video');
-  preview.addEventListener('pointerenter', e => {
-    if (motion.matches || e.pointerType !== 'mouse') return;
-    video.play().then(() => {
-      if (!video.paused) preview.classList.add('playing');
-    }).catch(() => {});
-  });
-  function stopClip() {
-    video.pause();
-    preview.classList.remove('playing');
-  }
-  preview.addEventListener('pointerleave', stopClip);
-  if ('IntersectionObserver' in window) {
-    new IntersectionObserver(([entry]) => { if (!entry.isIntersecting) stopClip(); }).observe(preview);
+  // Each preview starts on its own still. Keep videos off the network until visible.
+  const clips = [...document.querySelectorAll('.preview video')];
+  const toggle = $('#motion-toggle');
+  if ('IntersectionObserver' in window && clips[0]?.canPlayType('video/mp4')) {
+    const visible = new Set();
+    const connection = navigator.connection;
+    let saveData = connection?.saveData;
+    function preferStills() {
+      if (motion.matches || saveData) return true;
+      try { return localStorage.getItem('yz-paused') === 'true'; } catch { return false; }
+    }
+    let paused = preferStills();
+    function sync(clip) {
+      if (paused || document.hidden || !visible.has(clip)) {
+        clip.pause();
+        return;
+      }
+      if (!clip.src) {
+        clip.muted = true;
+        clip.src = clip.dataset.src;
+      }
+      clip.play().catch(error => {
+        // Some mobile power-saving modes require an explicit play gesture.
+        if (error.name === 'NotAllowedError') setPaused(true);
+      });
+    }
+    function setPaused(value) {
+      paused = value;
+      toggle.dataset.paused = value;
+      toggle.title = (value ? 'Play' : 'Pause') + ' publication animations';
+      toggle.setAttribute('aria-label', toggle.title);
+      clips.forEach(sync);
+    }
+    setPaused(paused);
+    toggle.hidden = false;
+    toggle.addEventListener('click', () => {
+      setPaused(!paused);
+      store('yz-paused', paused);
+    });
+    const threshold = 0.1;
+    const observer = new IntersectionObserver(entries => {
+      for (const { target, intersectionRatio } of entries) {
+        if (intersectionRatio >= threshold) visible.add(target);
+        else visible.delete(target);
+        sync(target);
+      }
+    }, { threshold, rootMargin: '-60px 0px 0px' });
+    clips.forEach(clip => {
+      clip.addEventListener('playing', () => clip.classList.add('ready'));
+      clip.addEventListener('error', () => clip.classList.remove('ready'));
+      observer.observe(clip);
+    });
+    document.addEventListener('visibilitychange', () => clips.forEach(sync));
+    motion.addEventListener('change', () => setPaused(preferStills()));
+    connection?.addEventListener('change', () => {
+      if (saveData === connection.saveData) return;
+      saveData = connection.saveData;
+      setPaused(preferStills());
+    });
   }
 
   // A sampled surface behind the portrait, drawn once at the actual display resolution.

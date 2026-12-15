@@ -5,7 +5,7 @@
 GitHub Pages serves the root of the `main` branch directly. For a local preview, run `python3 -m http.server 8000 --bind 127.0.0.1` here and visit [localhost](http://127.0.0.1:8000/).
 
 - Edit `index.html` for the profile, publications and experience. Layout and interactions live in `assets/css/home.css` and `assets/js/home.js`.
-- Each paper links to a plain file in `assets/bib/`. The citation dialog, copy button and download all use that file. Preview images are in `images/research/`.
+- Each paper links to a plain file in `assets/bib/`. The citation dialog, copy button and download all use that file. The original 3D illustrations in `images/research/` pair muted MP4 loops with WebP stills. Use the same basename and a 16∶9 frame for both. The page plays visible previews and defaults to stills when visitors prefer reduced motion or use data saving.
 - The print layout in `assets/css/print.css` doubles as a compact CV. To refresh `assets/Yufan-Zhou-CV.pdf`, print the live homepage on A4 with browser headers and footers off. Check the page count and links. The older PDF remains at its original address.
 - Keep `vpt-project-page/` at this path for links in the paper. It includes the static 3D examples, comparison images and videos. Its viewer uses a local Three.js r158 bundle with OrbitControls. The distribution license is beside the bundle.
 - The original AcadHomepage template is credited below. The current site uses `.nojekyll`, so changes to the legacy templates and Markdown pages do not update the live homepage.
