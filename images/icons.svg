@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <symbol id="email" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="2.6"/><path d="m3.5 6 7.3 5.7a2 2 0 0 0 2.4 0L20.5 6"/></symbol>
+  <symbol id="scholar" viewBox="0 0 24 24"><path d="m1 9 11-5 11 5-11 5Z"/><path d="M5 11v6q7 5 14 0v-6m3-1v6"/></symbol>
+  <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7A11.6 11.6 0 0 0 8.33 23.3c.58.1.8-.25.8-.56v-2.18c-3.24.71-3.92-1.36-3.92-1.36-.52-1.35-1.29-1.71-1.29-1.71-1.06-.72.08-.71.08-.71 1.17.09 1.78 1.2 1.78 1.2 1.04 1.78 2.72 1.27 3.38.98.11-.75.41-1.27.74-1.56-2.58-.3-5.3-1.29-5.3-5.74 0-1.27.45-2.31 1.19-3.13-.12-.29-.51-1.48.11-3.08 0 0 .97-.31 3.2 1.19a11.27 11.27 0 0 1 5.83 0c2.22-1.5 3.19-1.19 3.19-1.19.64 1.6.24 2.79.12 3.08.74.82 1.18 1.86 1.18 3.13 0 4.46-2.72 5.44-5.31 5.73.42.37.79 1.07.79 2.16v3.19c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></symbol>
+  <symbol id="x" viewBox="0 0 24 24"><path d="M3 3h5l13 18h-5ZM21 3l-7.5 8.5M10.5 13 3 21"/></symbol>
+  <symbol id="orcid" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.4"/><path d="M7 10v6.5M7 7.2v.12M10.9 8h2.2c6 0 6 8.5 0 8.5h-2.2Z"/></symbol>
+  <symbol id="moon" viewBox="0 0 24 24"><path d="M20.9 13.15A9 9 0 0 1 10.85 3.1 9 9 0 1 0 20.9 13.15Z"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 1.5v2M12 20.5v2M1.5 12h2M20.5 12h2M4.56 4.56 6 6m12 12 1.44 1.44M4.56 19.44 6 18M18 6l1.44-1.44"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="up" viewBox="0 0 24 24"><path d="M12 21V3m-7 7 7-7 7 7"/></symbol>
+  <symbol id="paper" viewBox="0 0 24 24"><path d="M6 2h8l6 6v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"/><path d="M14 2v6h6M8 12h8m-8 4h6"/></symbol>
+  <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M2.5 12h19"/></symbol>
+  <symbol id="demo" viewBox="0 0 24 24"><path d="m2.8 7 9.2-5 9.2 5v10L12 22l-9.2-5Z"/><path d="M3 7l9 5 9-5m-9 5v10"/></symbol>
+  <symbol id="video" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path fill="currentColor" stroke="none" d="M9.6 7.5 16.7 12l-7.1 4.5Z"/></symbol>
+  <symbol id="cite" viewBox="0 0 24 24"><path d="M10 6H3v7h4l-3 6h3l3-6ZM21 6h-7v7h4l-3 6h3l3-6Z"/></symbol>
+  <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+  <symbol id="list" viewBox="0 0 24 24"><path d="M3 5h2m4 0h12M3 12h2m4 0h12M3 19h2m4 0h12"/></symbol>
+  <symbol id="open" viewBox="0 0 24 24"><path d="M3 7h18M3 16h18"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+  <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M4 16q-1.5 0-1.5-2V4.5a2 2 0 0 1 2-2H14q2 0 2 1.5"/></symbol>
+  <symbol id="download" viewBox="0 0 24 24"><path d="M12 2v13l-5-5m5 5 5-5M3 16v3a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-3"/></symbol>
+  <symbol id="data" viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="8" ry="3.2"/><path d="M4 5.5v13c0 4.2 16 4.2 16 0v-13M4 12c0 4.2 16 4.2 16 0"/></symbol>
+</svg>

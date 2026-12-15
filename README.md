@@ -1,3 +1,18 @@
+# Yufan Zhou
+
+[Academic homepage](https://wiserzhou.github.io/) · [Volume Pose Transformer](https://wiserzhou.github.io/vpt-project-page/) · [Paper](https://arxiv.org/abs/2612.16380)
+
+GitHub Pages serves the root of the `main` branch directly. For a local preview, run `python3 -m http.server 8000 --bind 127.0.0.1` here and visit [localhost](http://127.0.0.1:8000/).
+
+- Edit `index.html` for the profile, publications and experience. Layout and interactions live in `assets/css/home.css` and `assets/js/home.js`.
+- Each paper links to a plain file in `assets/bib/`. The citation dialog, copy button and download all use that file. Preview images are in `images/research/`.
+- The print layout in `assets/css/print.css` doubles as a compact CV. To refresh `assets/Yufan-Zhou-CV.pdf`, print the live homepage on A4 with browser headers and footers off. Check the page count and links. The older PDF remains at its original address.
+- Keep `vpt-project-page/` at this path for links in the paper. It includes the static 3D examples, comparison images and videos. Its viewer uses a local Three.js r158 bundle with OrbitControls. The distribution license is beside the bundle.
+- The original AcadHomepage template is credited below. The current site uses `.nojekyll`, so changes to the legacy templates and Markdown pages do not update the live homepage.
+
+<details>
+<summary>Original template documentation</summary>
+
 
 <h1 align="center">
 AcadHomepage
@@ -70,3 +85,5 @@ Some examples:
 - AcadHomepage incorporates Font Awesome, which is distributed under the terms of the SIL OFL 1.1 and MIT License.
 - AcadHomepage is influenced by the github repo [mmistakes/minimal-mistakes](https://github.com/mmistakes/minimal-mistakes), which is distributed under the MIT License.
 - AcadHomepage is influenced by the github repo [academicpages/academicpages.github.io](https://github.com/academicpages/academicpages.github.io), which is distributed under the MIT License.
+
+</details>
