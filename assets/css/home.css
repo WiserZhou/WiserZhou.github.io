@@ -134,7 +134,7 @@ h1 span { display: inline-block; vertical-align: .12em; color: var(--blue); font
   min-height: 2.35rem;
 }
 .contacts a { color: var(--ink); }
-.contacts a:hover, footer a:hover, #projects a:hover, h3 a:hover { color: var(--blue); text-decoration: none; }
+.contacts a:hover, footer a:hover, h3 a:hover { color: var(--blue); text-decoration: none; }
 .contacts svg { width: 1.3em; height: 1.3em; }
 .contacts .arrow { width: .84em; height: .84em; }
 .contacts .cv, .dialog-actions button { background: var(--ink); color: var(--paper); padding: .12rem .96rem; border-radius: 8px; }
@@ -184,8 +184,7 @@ h3 a { color: inherit; }
 #experience h3 { font-size: .77rem; text-transform: uppercase; letter-spacing: .095em; color: var(--blue); margin-bottom: 1.1rem; }
 #experience ul { display: grid; gap: 1.45rem; }
 .date { font-variant-numeric: tabular-nums; font-size: .84rem; font-weight: 510; color: var(--quiet); }
-#projects h3, h4 { font-size: 1.1rem; letter-spacing: -.02em; line-height: 1.4; }
-#projects .arrow { color: var(--blue); vertical-align: -.06em; }
+h4 { font-size: 1.1rem; letter-spacing: -.02em; line-height: 1.4; }
 .lower p, #honors li { font-size: .95rem; line-height: 1.55; }
 .lower p { color: var(--quiet); margin-top: .25em; text-wrap: pretty; }
 #honors ul { display: grid; gap: .82rem; }

@@ -18,7 +18,7 @@ The previews illustrate the methods and results below. The homepage loads the re
 - [VPT](https://wiserzhou.github.io/vpt-project-page/#demo) uses the LM-O watering can (example 1426). The preview follows the selected head and marks five of its 10,000 occupied-voxel correspondences.
 - [OmniPart](https://omnipart.github.io/) uses [sample 010](https://huggingface.co/datasets/omnipart/OmniPart-page-assets/tree/main/3d-models). All three views use the part displacements between the original and exploded Gaussian splats.
 - [MTID, Figure 2](https://arxiv.org/pdf/2507.03393#page=4) and the [project overview](https://yuankjing.github.io/MTID-Project-Page/) guide the animation of the temporal U-Net. The grids and pulses illustrate masked initialization, latent guidance and joint denoising. They are schematic.
-- [FreeBlend, Figure 5](https://arxiv.org/pdf/2502.05606#page=9) compares results without and with feedback. The right panel shows an excerpt from the second [video demonstration](https://petershen-csworld.github.io/FreeBlend/), with the Luma mark preserved.
+- [FreeBlend, Figure 2](https://arxiv.org/pdf/2502.05606#page=4) supplies the two concept images and the first cat–car result. The preview cycles through the three FreeBlend examples in [Figure 3](https://arxiv.org/pdf/2502.05606#page=7) and [Figure 10](https://arxiv.org/pdf/2502.05606#page=16). The moving lines illustrate the two inputs converging. The transitions separate finished images.
 
 <details>
 <summary>Original template documentation</summary>
