@@ -24,8 +24,8 @@
     try { savedTheme = localStorage.getItem('yz-theme'); } catch {}
     root.dataset.theme = savedTheme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
   </script>
-  <link rel="stylesheet" href="assets/css/home.css?v=2">
-  <link rel="stylesheet" href="assets/css/print.css?v=2" media="print">
+  <link rel="stylesheet" href="assets/css/home.css?v=3">
+  <link rel="stylesheet" href="assets/css/print.css?v=3" media="print">
   <script defer src="assets/js/home.js?v=3"></script>
   <script type="application/ld+json">
     {
@@ -59,7 +59,6 @@
         <a href="#about" aria-current="location">About</a>
         <a href="#publications">Publications</a>
         <a href="#experience">Experience</a>
-        <a href="#projects">Projects</a>
         <a href="#honors">Honors</a>
       </nav>
       <button type="button" class="icon-button js-only" id="theme" aria-label="Switch theme">
@@ -82,7 +81,7 @@
         </div>
         <p class="intro" id="research">I work on <strong>3D vision</strong> and <strong>embodied AI</strong>, with a focus on object pose estimation, part-aware 3D generation and action planning from video.</p>
         <div class="contacts" role="group" aria-label="Contact and profiles">
-          <a class="cv" href="assets/Yufan-Zhou-CV.pdf?v=2" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="images/icons.svg#paper"/></svg>CV <svg aria-hidden="true" class="arrow"><use href="images/icons.svg#arrow"/></svg></a>
+          <a class="cv" href="assets/Yufan-Zhou-CV.pdf?v=3" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="images/icons.svg#paper"/></svg>CV <svg aria-hidden="true" class="arrow"><use href="images/icons.svg#arrow"/></svg></a>
           <a href="mailto:yfzhou@stu.hit.edu.cn" title="yfzhou@stu.hit.edu.cn"><svg aria-hidden="true"><use href="images/icons.svg#email"/></svg>Email</a>
           <a href="https://scholar.google.com/citations?user=dNe36RoAAAAJ&amp;hl=en"><svg aria-hidden="true"><use href="images/icons.svg#scholar"/></svg>Google Scholar</a>
           <a href="https://github.com/WiserZhou"><svg aria-hidden="true"><use href="images/icons.svg#github"/></svg>GitHub</a>
@@ -179,14 +178,14 @@
           </article>
           <article id="freeblend" aria-labelledby="freeblend-title">
             <a href="https://petershen-csworld.github.io/FreeBlend/" class="preview" tabindex="-1">
-              <img src="images/research/freeblend.webp?v=3" width="768" height="432" alt="FreeBlend results for an eagle and a parrot with and without feedback, alongside the project video." loading="lazy">
-              <video muted playsinline preload="none" aria-hidden="true" data-src="images/research/freeblend.mp4?v=3"></video>
+              <img src="images/research/freeblend.webp?v=4" width="768" height="432" alt="A cat and a sports car on the left, with three FreeBlend results combining their features on the right." loading="lazy">
+              <video muted playsinline preload="none" aria-hidden="true" data-src="images/research/freeblend.mp4?v=4"></video>
             </a>
             <div class="paper-body">
               <p class="venue">NeurIPS 2025 · GenProCC Workshop <a class="oral" href="https://genprocc.github.io/#posters" title="FreeBlend in the GenProCC 2025 program">Oral</a></p>
               <h3 id="freeblend-title"><a href="https://arxiv.org/abs/2502.05606">FreeBlend: Advancing Concept Blending with Staged Feedback-Driven Interpolation Diffusion</a></h3>
               <p class="authors"><strong>Yufan Zhou*</strong>, Haoyu&nbsp;Shen*, Huan&nbsp;Wang</p>
-              <p class="summary">FreeBlend combines two concepts, such as an eagle and a parrot, in one image without extra training.</p>
+              <p class="summary">FreeBlend combines features from two concepts, such as a cat and a sports car, without extra training.</p>
               <div class="resources">
                 <a href="https://petershen-csworld.github.io/FreeBlend/"><svg aria-hidden="true"><use href="images/icons.svg#globe"/></svg>Project</a>
                 <a href="https://arxiv.org/pdf/2502.05606"><svg aria-hidden="true"><use href="images/icons.svg#paper"/></svg>PDF</a>
@@ -239,28 +238,6 @@
             </ul>
           </div>
         </div>
-      </section>
-
-      <section id="projects" class="lower" aria-labelledby="projects-title">
-        <h2 id="projects-title">Projects &amp; surveys</h2>
-        <ul class="columns">
-          <li>
-            <h3><a href="https://github.com/WiserZhou/A-Survey-of-Procedure-Planning-in-Instructional-Videos">Procedure planning in videos <svg class="arrow" aria-hidden="true"><use href="images/icons.svg#arrow"/></svg></a></h3>
-            <p>A reading list on inferring actions from visual observations.</p>
-          </li>
-          <li>
-            <h3><a href="https://github.com/WiserZhou/A-Survey-of-Synthetic-Images-Methods-with-Diffusion">Synthetic data with diffusion <svg class="arrow" aria-hidden="true"><use href="images/icons.svg#arrow"/></svg></a></h3>
-            <p>A survey of diffusion methods for generating training images.</p>
-          </li>
-          <li>
-            <h3><a href="https://github.com/WiserZhou/AccessibilityService">AutoDroid <svg class="arrow" aria-hidden="true"><use href="images/icons.svg#arrow"/></svg></a></h3>
-            <p>An Android assistant that uses accessibility services to interact with apps.</p>
-          </li>
-          <li>
-            <h3><a href="https://github.com/yxf203/Intelligent-Travel-Assistant">Intelligent Travel Assistant <svg class="arrow" aria-hidden="true"><use href="images/icons.svg#arrow"/></svg></a></h3>
-            <p>A virtual guide that answers questions about travel destinations.</p>
-          </li>
-        </ul>
       </section>
 
       <section id="honors" class="lower" aria-labelledby="honors-title">
