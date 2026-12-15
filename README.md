@@ -13,11 +13,11 @@ GitHub Pages serves the root of the `main` branch directly. For a local preview,
 
 ## Publication previews
 
-The previews use the published results below. The homepage loads the rendered videos and stills so that visitors can browse the papers without downloading 3D models.
+The previews illustrate the methods and results below. The homepage loads the rendered videos and stills so that visitors can browse the papers without downloading 3D models.
 
 - [VPT](https://wiserzhou.github.io/vpt-project-page/#demo) uses the LM-O watering can (example 1426). The preview follows the selected head and marks five of its 10,000 occupied-voxel correspondences.
 - [OmniPart](https://omnipart.github.io/) uses [sample 010](https://huggingface.co/datasets/omnipart/OmniPart-page-assets/tree/main/3d-models). All three views use the part displacements between the original and exploded Gaussian splats.
-- [MTID, Figure 7b](https://arxiv.org/pdf/2507.03393#page=21) supplies the start and goal images and the three four-step predictions. The timeline shows the actions in each plan.
+- [MTID, Figure 2](https://arxiv.org/pdf/2507.03393#page=4) and the [project overview](https://yuankjing.github.io/MTID-Project-Page/) guide the animation of the temporal U-Net. The grids and pulses illustrate masked initialization, latent guidance and joint denoising. They are schematic.
 - [FreeBlend, Figure 5](https://arxiv.org/pdf/2502.05606#page=9) compares results without and with feedback. The right panel shows an excerpt from the second [video demonstration](https://petershen-csworld.github.io/FreeBlend/), with the Luma mark preserved.
 
 <details>
