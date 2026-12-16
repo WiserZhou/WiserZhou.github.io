@@ -8,7 +8,7 @@
   <meta name="author" content="Yufan Zhou">
   <link rel="canonical" href="https://wiserzhou.github.io/">
   <link rel="alternate" type="application/rss+xml" title="Yufan Zhou · Blog" href="/blog/feed.xml">
-  <link rel="icon" type="image/svg+xml" href="/images/mark.svg?v=2">
+  <link rel="icon" type="image/svg+xml" href="/images/mark.svg?v=3">
   <meta property="og:type" content="profile">
   <meta property="og:title" content="Yufan Zhou 周雨凡 · HKU">
   <meta property="og:description" content="3D vision and humanoid robotics at the University of Hong Kong. Papers, demos, code and research experience.">
@@ -16,8 +16,6 @@
   <meta property="og:image" content="https://wiserzhou.github.io/images/research/portrait.webp">
   <meta property="og:image:alt" content="Yufan Zhou">
   <meta name="twitter:card" content="summary">
-  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/academic/newsreader.woff2" crossorigin>
-  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/academic/inter.woff2" crossorigin>
   <script>
     const root = document.documentElement;
     root.classList.add('js');
@@ -25,10 +23,10 @@
     try { savedTheme = localStorage.getItem('yz-theme'); } catch {}
     root.dataset.theme = savedTheme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
   </script>
-  <link rel="stylesheet" href="/assets/css/home.css?v=5">
-  <link rel="stylesheet" href="/assets/css/print.css?v=5" media="print">
-  <script defer src="/assets/js/site.js?v=1"></script>
-  <script defer src="/assets/js/home.js?v=4"></script>
+  <link rel="stylesheet" href="/assets/css/home.css?v=6">
+  <link rel="stylesheet" href="/assets/css/print.css?v=6" media="print">
+  <script defer src="/assets/js/site.js?v=2"></script>
+  <script defer src="/assets/js/home.js?v=5"></script>
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -58,7 +56,7 @@
   <a class="skip" href="#publications">Skip to publications</a>
   <header class="mast">
     <div class="wrap nav-bar">
-      <a class="brand" href="#top" aria-label="Yufan Zhou, home"><img src="/images/mark.svg?v=2" alt="" width="45" height="32"></a>
+      <a class="brand" href="#top" aria-label="Yufan Zhou, home"><svg aria-hidden="true" viewBox="0 0 52 36"><path d="M0 4h7l7 12 7.5-12h6.4L17 21v11h-6V21zM31 4h19v4L32.6 27H50v5H23v-4L40.7 9H28z"/><circle cx="25" cy="18.5" r="3.1"/></svg></a>
       <nav id="nav" aria-label="Main">
         <a href="#about" aria-current="location">About</a>
         <a href="#publications">Publications</a>
@@ -78,39 +76,41 @@
   <main id="main">
     <section id="about" aria-labelledby="name">
       <div class="wrap hero">
-        <div class="identity">
-          <h1 id="name">Yufan Zhou <span lang="zh-Hans">周雨凡</span></h1>
-          <div class="print-focus">3D vision · Embodied AI</div>
-          <p>I’m a PhD student at the
-            <a href="https://www.hku.hk/">University of Hong&nbsp;Kong</a>, advised by <a href="https://difanzou.github.io/">Prof.&nbsp;Difan&nbsp;Zou</a>.
-            <span>I’m also a research intern at <a href="https://www.galbot.com/">Galbot</a>.</span></p>
-        </div>
-        <p class="intro" id="research">My research lies at the intersection of <strong>3D vision</strong> and <strong>humanoid robotics</strong>. I study how to recover object poses and human–object interactions from visual observations, and how to translate human motion into physically plausible whole-body behaviors for humanoid robots. My broader goal is to enable robots to learn from humans and interact naturally with the physical world.</p>
-        <div class="contacts" role="group" aria-label="Contact and profiles">
-          <div class="email">
+        <div class="bio">
+          <div class="identity">
+            <h1 id="name">Yufan Zhou <span lang="zh-Hans">周雨凡</span></h1>
+            <div class="print-focus">3D vision · Humanoid robotics</div>
+            <p>I’m a PhD student at the
+              <a href="https://www.hku.hk/">University of Hong&nbsp;Kong</a>, advised by <a href="https://difanzou.github.io/">Prof.&nbsp;Difan&nbsp;Zou</a>.
+              <span>I’m also a research intern at <a href="https://www.galbot.com/">Galbot</a>.</span></p>
+          </div>
+          <p class="intro" id="research">My research lies at the intersection of <strong>3D vision</strong> and <strong>humanoid robotics</strong>. I study how to recover object poses and <span>human–object</span> interactions from visual observations, and how to translate human motion into physically plausible <span>whole-body</span> behaviors for humanoid robots. My broader goal is to enable robots to learn from humans and interact naturally with the physical world.</p>
+          <div class="contacts" role="group" aria-label="Contact and profiles">
+            <a class="cv primary" href="assets/Yufan-Zhou-CV.pdf?v=5" target="_blank" rel="noopener"><span><span class="view-label">View </span>CV</span> <svg aria-hidden="true" class="arrow"><use href="/images/icons.svg#arrow"/></svg></a>
+            <div class="email">
+              <a href="mailto:yufanzhou@connect.hku.hk">yufanzhou@connect.hku.hk</a>
+              <button class="icon-button js-only" id="copy-email" type="button" aria-label="Copy email address" title="Copy email address">
+                <svg aria-hidden="true"><use href="/images/icons.svg#copy"/></svg>
+              </button>
+              <span role="status"></span>
+            </div>
+            <div class="profiles">
+              <a href="https://scholar.google.com/citations?user=dNe36RoAAAAJ&amp;hl=en" title="Google Scholar"><svg aria-hidden="true"><use href="/images/icons.svg#scholar"/></svg><span>Google Scholar</span></a>
+              <a href="https://github.com/WiserZhou" title="GitHub"><svg aria-hidden="true"><use href="/images/icons.svg#github"/></svg><span>GitHub</span></a>
+              <a href="https://orcid.org/0009-0001-2671-1308" title="ORCID"><svg aria-hidden="true"><use href="/images/icons.svg#orcid"/></svg><span>ORCID</span></a>
+              <a href="https://x.com/WZhou72767" aria-label="X, formerly Twitter" title="X"><svg aria-hidden="true"><use href="/images/icons.svg#x"/></svg><span>X</span></a>
+            </div>
+          </div>
+          <div class="print-contacts">
             <a href="mailto:yufanzhou@connect.hku.hk">yufanzhou@connect.hku.hk</a>
-            <button class="icon-button js-only" id="copy-email" type="button" aria-label="Copy email address" title="Copy email address">
-              <svg aria-hidden="true"><use href="/images/icons.svg#copy"/></svg>
-            </button>
-            <span role="status"></span>
-          </div>
-          <div class="profiles">
-            <a class="cv" href="assets/Yufan-Zhou-CV.pdf?v=5" target="_blank" rel="noopener">CV <svg aria-hidden="true" class="arrow"><use href="/images/icons.svg#arrow"/></svg></a>
-            <a href="https://scholar.google.com/citations?user=dNe36RoAAAAJ&amp;hl=en">Google Scholar</a>
+            <a href="https://wiserzhou.github.io/">wiserzhou.github.io</a>
             <a href="https://github.com/WiserZhou">GitHub</a>
+            <a href="https://scholar.google.com/citations?user=dNe36RoAAAAJ&amp;hl=en">Google Scholar</a>
             <a href="https://orcid.org/0009-0001-2671-1308">ORCID</a>
-            <a href="https://x.com/WZhou72767" aria-label="X, formerly Twitter">X</a>
           </div>
-        </div>
-        <div class="print-contacts">
-          <a href="mailto:yufanzhou@connect.hku.hk">yufanzhou@connect.hku.hk</a>
-          <a href="https://wiserzhou.github.io/">wiserzhou.github.io</a>
-          <a href="https://github.com/WiserZhou">GitHub</a>
-          <a href="https://scholar.google.com/citations?user=dNe36RoAAAAJ&amp;hl=en">Google Scholar</a>
-          <a href="https://orcid.org/0009-0001-2671-1308">ORCID</a>
         </div>
         <div class="portrait">
-          <img alt="Yufan Zhou" src="images/research/portrait.webp" width="800" height="1200" fetchpriority="high">
+          <img alt="Yufan Zhou" src="images/research/profile.webp" width="1167" height="1689" fetchpriority="high">
         </div>
       </div>
     </section>
@@ -121,7 +121,6 @@
       <section id="publications" aria-labelledby="papers-title">
         <div class="section-head" id="news">
           <h2 id="papers-title">Publications</h2>
-          <span class="contribution"><span>*</span> Equal contribution</span>
           <div class="paper-tools js-only">
             <button type="button" class="icon-button" id="motion-toggle" aria-label="Play publication animations" hidden>
               <svg class="play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5 19 12 7 19.5Z"/></svg>
@@ -211,9 +210,12 @@
             </div>
           </article>
         </div>
+        <p class="contribution">* Equal contribution</p>
       </section>
 
-      <section id="experience" class="lower" aria-labelledby="exp-title">
+    </div>
+    <div class="background">
+      <section id="experience" class="lower wrap" aria-labelledby="exp-title">
         <h2 id="exp-title">Experience</h2>
         <div class="experience-groups">
           <div>
@@ -260,7 +262,7 @@
         </div>
       </section>
 
-      <section id="honors" class="lower" aria-labelledby="honors-title">
+      <section id="honors" class="lower wrap" aria-labelledby="honors-title">
         <h2 id="honors-title">Honors</h2>
         <ul>
           <li><span class="date">2024</span>National Scholarship, Ministry of Education of China</li>
@@ -288,7 +290,7 @@
     <pre tabindex="0"><code></code></pre>
     <div class="dialog-actions">
       <a download><svg aria-hidden="true"><use href="/images/icons.svg#download"/></svg>Download .bib</a>
-      <button type="button" id="copy"><svg aria-hidden="true"><use href="/images/icons.svg#copy"/></svg><span aria-live="polite">Copy</span></button>
+      <button type="button" id="copy" class="primary"><svg aria-hidden="true"><use href="/images/icons.svg#copy"/></svg><span aria-live="polite">Copy</span></button>
     </div>
   </dialog>
 </body>

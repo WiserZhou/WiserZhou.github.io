@@ -118,7 +118,7 @@ function page(home, {title, url, description, lang='en', article, content, previ
     .replace(' aria-current="location"', '')
     .replaceAll('href="#', 'href="/#')
     .replace('href="/blog/"', 'href="/blog/" aria-current="page"')
-    .replace('height="32"></a>', 'height="32"><span>Yufan Zhou</span></a>');
+    .replace('</svg></a>', '</svg><span>Yufan Zhou</span></a>');
   const foot = home.match(/<footer class="wrap">[\s\S]*?<\/footer>/)[0];
   const label = esc(title) + ' · ' + TITLE;
   return `<!doctype html>
@@ -131,7 +131,7 @@ ${GENERATED}
   <meta name="author" content="${TITLE}">
   <meta name="description" content="${esc(description)}">
   ${preview ? '<meta name="robots" content="noindex,nofollow">' : '<link rel="canonical" href="' + HOST + url + '">'}
-  <link rel="icon" type="image/svg+xml" href="/images/mark.svg?v=2">
+  <link rel="icon" type="image/svg+xml" href="/images/mark.svg?v=3">
   <link rel="alternate" type="application/rss+xml" title="Yufan Zhou · Blog" href="${FEED}">
   <meta property="og:type" content="${article ? 'article' : 'website'}">
   <meta property="og:title" content="${label}">
@@ -140,7 +140,7 @@ ${GENERATED}
   <meta property="og:image" content="${HOST}/images/research/portrait.webp">
   ${head}
   ${base}
-  <link rel="stylesheet" href="/assets/css/blog.css?v=1">
+  <link rel="stylesheet" href="/assets/css/blog.css?v=2">
   ${article?.math ? '<link rel="stylesheet" href="/blog/assets/katex/katex.min.css">' : ''}
   ${siteJs}
 </head>
@@ -162,7 +162,7 @@ function entry(p, compact = false) {
 }
 
 function archive(home, posts) {
-  const rss = `<a class="subscribe" href="${FEED}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="19" r="1.45" fill="currentColor"/><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/></svg>RSS feed</a>`;
+  const rss = `<a class="subscribe primary" href="${FEED}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="19" r="1.45" fill="currentColor"/><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/></svg>RSS feed</a>`;
   const groups = new Map();
   for (const p of posts) {
     const year = p.date.slice(0, 4);
@@ -182,9 +182,9 @@ function archive(home, posts) {
         <h1>Blog</h1>
         <p class="blog-lead">${DESCRIPTION}</p>
         <p class="notice">No posts yet. Follow the RSS feed for the first one.</p>
-        <div class="blog-links">${rss}<a href="/#publications">Browse publications <span aria-hidden="true">↗</span></a></div>
+        <div class="blog-links">${rss}<a href="/#publications">Browse publications <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></a></div>
       </div>
-      <img src="/images/notebook.svg" width="460" height="380" alt="">
+      <img src="/images/research/notebook.webp" width="1320" height="1003" alt="">
     </div>`;
   return page(home, { title: 'Blog', url: '/blog/', description: DESCRIPTION, content });
 }
