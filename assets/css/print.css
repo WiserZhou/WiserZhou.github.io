@@ -1,43 +1,49 @@
-@page { size: A4; margin: 13mm 15mm; }
+@page { size: A4; margin: 12mm 13mm; }
 :root, :root[data-theme] {
   color-scheme: light;
+  --font: -apple-system, "Helvetica Neue", Arial, sans-serif;
   --paper: white;
-  --ink: #1c1b19;
-  --text: #2e2c28;
-  --quiet: #45433f;
-  --accent: #90351c;
-  --rule: #cfcac2;
+  --ink: #18181a;
+  --text: #29292d;
+  --quiet: #46464a;
+  --accent: #004eaa;
+  --rule: #c9c9cc;
 }
-body { font: 10pt/1.4 Inter, sans-serif; }
+body { font: 10pt/1.4 var(--font); letter-spacing: -.01em; }
 header, footer.wrap, #recent, .preview, .summary, .portrait, .contacts, .skip,
 .paper-tools.js-only, .resources a.cite, .arrow, .identity p, .intro { display: none; }
-.wrap { width: auto; }
-#about { overflow: visible; }
+.wrap { width: 100%; margin: 0; }
+#about, :root[data-theme] #about, .background { background: none; }
 .hero { display: flex; align-items: center; justify-content: space-between; gap: 0; padding: 0 0 10pt; }
+.bio { display: contents; }
 .identity h1 { font-size: 25pt; margin: 0; }
-h1 span { font-size: 14pt; }
+.identity h1 span { font-size: 14pt; }
 .print-focus { display: block; font-size: 9.4pt; font-weight: 520; color: var(--quiet); margin-top: 3pt; }
 .lower p a, .print-contacts a, .resources a { text-decoration: none; color: var(--accent); }
 .print-contacts {
   display: flex; max-width: 48%; justify-content: end; flex-wrap: wrap; font-size: 8.4pt; gap: 1pt 12pt; line-height: 1.4;
 }
 h2 { font-size: 15pt; line-height: 1.2; }
-main > .wrap:not(.hero) { display: flex; flex-direction: column; }
+main { display: flex; flex-direction: column; }
+.background { display: contents; }
+#about { order: -2; }
 #experience { order: -1; }
-#publications, .lower { border: none; border-top: 1px solid var(--rule); padding: 10pt 0; }
+#publications, .lower { border: none; border-top: 1px solid var(--rule); padding: 9pt 0; }
 .section-head, .lower h2 { border: none; padding: 0; margin-bottom: 7pt; }
-.contribution { margin-left: auto; font-size: 8.4pt; }
-.experience-groups { gap: 9pt; }
-.columns { gap: 8pt 18pt; }
-#experience h3 { font: 640 8.6pt/1.45 Inter,sans-serif; text-transform: uppercase; letter-spacing: .055em; margin-bottom: 4pt; padding-bottom: 0; border: none; }
+.contribution { margin: 5pt 0 0; font-size: 8.4pt; }
+.experience-groups { gap: 9pt; margin: 0; }
+.experience-groups > div, .columns li, #honors { display: block; }
+.columns li + li, #honors li + li { border: none; padding: 0; margin: 0; }
+.columns { display:grid; grid-template-columns: 1fr 1fr; gap: 8pt 18pt; }
+#experience h3 { font: 640 8.6pt/1.45 var(--font); text-transform: uppercase; letter-spacing: .055em; margin-bottom: 4pt; padding-bottom: 0; border: none; }
 #experience li, article { break-inside: avoid; }
-.date { font: 510 8.9pt/1.45 Inter,sans-serif; }
+.date { font: 510 8.9pt/1.45 var(--font); }
 h4 { font-size: 10.2pt; margin: 0; }
-.lower p, .authors, #honors li { font-size: 9.6pt; line-height: 1.4; margin-top: 1pt; }
-.papers[data-layout], .papers[data-layout] article { display: block; padding: 0; border: none; }
-article + article { margin-top: 11pt; }
+.lower p, .lower p + p, .authors, #honors li { font-size: 9.4pt; line-height: 1.36; margin-top: 1pt; }
+.papers[data-layout], .papers[data-layout] article, .papers[data-layout] article + article { display: block; padding: 0; border: none; }
+.papers[data-layout] article + article { margin-top: 8pt; }
 .papers[data-layout] .paper-body { display: grid; grid-template-columns: 1fr auto; }
-.venue { grid-area: 1/1; font: 630 9pt/1.5 Inter,sans-serif; gap: 0 6pt; }
+.venue { grid-area: 1/1; font: 630 9pt/1.5 var(--font); gap: 0 6pt; }
 .venue a { font-size: 8pt; padding-left: 6pt; }
 :root[data-theme] .venue .oral, .venue .oral { color: var(--accent); background: none; padding: 0; gap: 0; }
 .venue .oral::before { content: "("; }
@@ -45,7 +51,7 @@ article + article { margin-top: 11pt; }
 .resources { grid-area: 1/2; gap: 10pt; margin: 0; font-size: 8.5pt; }
 .resources a { min-height: 0; }
 article h3, .authors { grid-column: 1/-1; }
-.papers h3 { margin: 1.5pt 0 .5pt; font: 620 10.7pt/1.35 Inter,sans-serif; }
+.papers h3 { text-wrap: pretty; margin: 1.5pt 0 .5pt; font: 620 10pt/1.32 var(--font); }
 #honors { padding-bottom: 0; }
-#honors ul { gap: 3pt; }
+#honors ul { display: grid; gap: 2pt; }
 #honors li { grid-template-columns: 43pt 1fr; }

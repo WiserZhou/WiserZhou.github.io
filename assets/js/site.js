@@ -7,13 +7,22 @@
   }
 
   const theme = $('#theme');
+  const systemTheme = matchMedia('(prefers-color-scheme: dark)');
+  let followSystem = true;
+  try { followSystem = !localStorage.getItem('yz-theme'); } catch {}
   function labelTheme() {
     const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
     theme.title = 'Switch to ' + next + ' mode';
     theme.setAttribute('aria-label', theme.title);
   }
   labelTheme();
+  systemTheme.addEventListener('change', event => {
+    if (!followSystem) return;
+    root.dataset.theme = event.matches ? 'dark' : 'light';
+    labelTheme();
+  });
   theme.addEventListener('click', () => {
+    followSystem = false;
     root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
     store('yz-theme', root.dataset.theme);
     labelTheme();
@@ -40,9 +49,10 @@
       menu.focus();
     }
   });
-  nav.addEventListener('focusout', e => {
-    if (!nav.contains(e.relatedTarget) && e.relatedTarget !== menu) setMenu(false);
+  document.addEventListener('focusin', e => {
+    if (nav.classList.contains('expanded') && !nav.contains(e.target) && e.target !== menu) setMenu(false);
   });
+  matchMedia('(max-width: 48.4375em)').addEventListener('change', () => setMenu(false));
 
   const address = $('#copy-email');
   if (address) {

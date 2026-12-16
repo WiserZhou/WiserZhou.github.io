@@ -6,21 +6,24 @@ export const editor = String.raw`<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <title>本地写作 · Yufan Zhou</title>
-<link rel="stylesheet" href="/assets/css/home.css?v=5">
+<link rel="stylesheet" href="/assets/css/home.css?v=6">
+<script>
+  if (matchMedia('(prefers-color-scheme: dark)').matches) document.documentElement.dataset.theme = 'dark';
+</script>
 <style>
-body { font: 15px/1.6 Inter, system-ui, sans-serif; letter-spacing:0; padding:0 clamp(14px,3vw,50px); }
+body { font: 15px/1.6 var(--font); letter-spacing:0; padding:0 clamp(14px,3vw,50px); }
 header, .title, .bar, .toolbar, .options, .action { display:flex; align-items:center; gap: 12px; flex-wrap:wrap; }
 header { min-height:76px; padding:12px 0; border-bottom:1px solid var(--rule); }
-.title { margin-right:auto; font-size:1.12rem; font-weight:600; }
+.title { margin-right:auto; font-size:1.2rem; font-weight:610; letter-spacing:0; }
 label { display:block; font-size:.86rem; color:var(--quiet); }
-input, textarea, button, select { color:var(--ink); font: inherit; border:1px solid var(--rule); border-radius:5px; padding:7px 11px; background:#fff; }
+input, textarea, button, select { color:var(--ink); font: inherit; border:1px solid var(--rule); border-radius:10px; padding:8px 12px; background:var(--paper); }
 input, textarea { width:100%; font-size:15px; }
-input::placeholder, textarea::placeholder { color:#8a877e; }
+input::placeholder, textarea::placeholder { color:var(--quiet); opacity:1; }
 select { max-width:min(52vw,18rem); }
-button { font-weight:500; font-size:.89rem; }
+button { border-radius:2em; font-weight:500; font-size:.89rem; }
 button:hover { border-color:var(--accent); color:var(--accent); }
-#generate { color:white; background:var(--accent); border-color:var(--accent); }
-#generate:hover { background:#893019; }
+#generate { color:white; background:var(--action); border-color:var(--action); }
+#generate:hover { background:#005cb9; }
 main { display:grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap:clamp(18px,3.5vw,64px); padding-bottom: 25px; }
 .bar { justify-content:space-between; min-height:60px; padding-block:12px; font-size:.86rem; color:var(--quiet); }
 .bar a { color:var(--accent); }
@@ -28,7 +31,7 @@ main { display:grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap:cla
 .options { gap:10px; flex-wrap:nowrap; margin-bottom:12px; align-items:end; }
 .options label:first-child { flex:auto; min-width:110px; }
 .options input, .options select { display:block; margin-top:4px; height:40px; }
-#title { font-size:1.56rem; font-weight:550; margin-bottom:12px; }
+#title { font-size:1.56rem; font-weight:550; margin-bottom:12px; letter-spacing:0; }
 summary { cursor:pointer; color:var(--quiet); font-size:.91rem; margin-block:10px; }
 details label { margin:8px 0; }
 .toolbar { gap:4px; margin: 15px 0 7px; }
@@ -42,9 +45,9 @@ details label { margin:8px 0; }
 #error, #feedback a { color:var(--accent); }
 #feedback a { text-decoration:underline; }
 #pane { position:sticky; top:0; align-self:start; }
-iframe { width:100%; height:calc(100svh - 176px); min-height:420px; border:1px solid var(--rule); border-radius:6px; background:var(--paper); }
-#empty { min-height:420px; height:calc(100svh - 176px); border:1px dashed #cfcac2; border-radius:6px; display:grid; justify-items:center; align-content:center; padding:2rem; color:var(--quiet); }
-#empty img { width:min(68%,300px); margin-bottom:1.5rem; }
+iframe { width:100%; height:calc(100svh - 176px); min-height:420px; border:1px solid var(--rule); border-radius:18px; background:var(--paper); }
+#empty { min-height:420px; height:calc(100svh - 176px); background:var(--wash); border-radius:18px; display:grid; justify-items:center; align-content:center; padding:2rem; color:var(--quiet); }
+#empty img { width:min(80%,370px); margin-bottom:.5rem; }
 #empty[hidden], [hidden] { display:none; }
 #state { font-size:.82rem; color:var(--quiet); }
 #state.dirty { color:var(--accent); }
@@ -54,13 +57,15 @@ iframe { width:100%; height:calc(100svh - 176px); min-height:420px; border:1px s
   .title { width:100%; }
   #empty { height:auto; min-height:250px; }
   .options { flex-wrap:wrap; }
+  input, #body, #slug, select { font-size:16px; }
+  button { min-height:44px; }
   .toolbar span { margin-left:0; }
 }
 </style>
 </head>
 <body>
 <header>
-  <h1 class="title"><img src="/images/mark.svg" alt="YZ" width="40" height="28">本地写作</h1>
+  <h1 class="title"><img src="/images/mark.svg?v=3" alt="YZ" width="40" height="28">本地写作</h1>
   <select aria-label="打开文章" id="files"><option value="">打开草稿或文章</option></select>
   <button id="new">新建</button>
   <button id="import">导入 Markdown</button>
@@ -99,7 +104,7 @@ iframe { width:100%; height:calc(100svh - 176px); min-height:420px; border:1px s
   <section id="pane" aria-label="文章预览">
     <div class="bar"><strong>实时预览</strong><a href="/blog/" target="_blank" rel="noopener">查看本地博客 ↗</a></div>
     <p id="error" role="alert"></p>
-    <div id="empty"><img src="/images/notebook.svg" alt="">输入正文后，文章会在这里显示。</div>
+    <div id="empty"><img src="/images/research/notebook.webp" alt="">输入正文后，文章会在这里显示。</div>
     <iframe id="preview" title="草稿预览" sandbox="allow-same-origin" hidden></iframe>
   </section>
 </main>
@@ -151,8 +156,9 @@ function render() {
       const doc=new DOMParser().parseFromString(data.html,'text/html');
       doc.querySelectorAll('script,.mast,footer,.skip').forEach(el=>el.remove());
       doc.querySelectorAll('a:not([href^="#"])').forEach(a=>a.removeAttribute('href'));
+      doc.documentElement.dataset.theme=document.documentElement.dataset.theme || 'light';
       const css=doc.createElement('style');
-      css.textContent='.post{padding:2rem 0}.post-end{display:none}.post h1{font-size:2rem}';
+      css.textContent='html{scroll-padding-top:0}.post{padding:2rem 0}.post-end{display:none}.post h1{font-size:2rem}';
       doc.head.appendChild(css);
       const frame=$('preview');
       let y=0;
