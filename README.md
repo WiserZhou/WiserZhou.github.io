@@ -16,7 +16,7 @@ GitHub Pages serves the root of the `main` branch directly. For a local preview,
 
 The previews illustrate the methods and results below. The homepage loads the rendered videos and stills so that visitors can browse the papers without downloading 3D models.
 
-- [URA](https://arxiv.org/abs/2612.29055) compares two simulated Unitree G1 flips from `WiserZhou/ura` (`g1_360flip_before.mp4` and `g1_360flip_after.mp4`). Both clips use the same timing, with slow motion during the flip. The colored lighting, floor and motion trails were added for the preview.
+- [URA](https://arxiv.org/abs/2612.29055) compares two simulated Unitree G1 flips from `WiserZhou/ura` (`g1_360flip_before.mp4` and `g1_360flip_after.mp4`). Both clips use the same timing, with slow motion during the flip. The preview uses a shared neutral background and soft shadows.
 - [VPT](https://wiserzhou.github.io/vpt-project-page/#demo) uses the LM-O watering can (example 1426). The preview follows the selected head and marks five of its 10,000 occupied-voxel correspondences.
 - [OmniPart](https://omnipart.github.io/) uses [sample 010](https://huggingface.co/datasets/omnipart/OmniPart-page-assets/tree/main/3d-models). All three views use the part displacements between the original and exploded Gaussian splats.
 - [MTID, Figure 2](https://arxiv.org/pdf/2507.03393#page=4) and the [project overview](https://yuankjing.github.io/MTID-Project-Page/) guide the animation of the temporal U-Net. The grids and pulses illustrate masked initialization, latent guidance and joint denoising. They are schematic.
