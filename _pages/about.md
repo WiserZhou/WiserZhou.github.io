@@ -46,7 +46,9 @@ You can find my CV here: [Yufan Zhou's Curriculum Vitae](../assets/English_CV.pd
 - **2024.04**: &nbsp;🎉 Awarded the Huawei Smart Base Scholarship.
 - **2023.12**: &nbsp;🎉 Won the National Third Prize in the Physics Experiment Competition with Unity 3D project.
 
-# 📝 Publications 
+# 📝 Publications
+
+\* Equal contribution · † Corresponding authors
 
 <!--  -->
 <div class='paper-box'>
@@ -60,8 +62,7 @@ You can find my CV here: [Yufan Zhou's Curriculum Vitae](../assets/English_CV.pd
 
 ## [OmniPart: Part-Aware 3D Generation with Semantic Decoupling and Structural Cohesion](https://arxiv.org/pdf/2507.06165)
 
-Yunhan Yang\*, **Yufan Zhou\***, Yuan-Chen Guo, Zi-Xin Zou, Yukun Huang, Ying-Tian Liu, Hao Xu, Ding Liang, Yan-Pei Cao, Xihui Liu
-<!-- **Yufan Zhou\***, Haoyu Shen\*, Huan Wang -->
+Yunhan Yang\*, **Yufan Zhou\***, Yuan-Chen Guo, Zi-Xin Zou, Yukun Huang, Ying-Tian Liu, Hao Xu, Ding Liang, Yan-Pei Cao†, Xihui Liu†
 
 - Proposes a part-aware 3D generation framework using structure planning and spatial flow modeling.
 - Achieves top performance with precise control over part granularity and localization.
@@ -74,7 +75,7 @@ Yunhan Yang\*, **Yufan Zhou\***, Yuan-Chen Guo, Zi-Xin Zou, Yukun Huang, Ying-Ti
 <div class='paper-box'>
   <div class='paper-box-image'>
     <div>
-      <div class="badge">Preprint 2025</div>
+      <div class="badge">NeurIPS 2025 GenProCC Workshop (Oral)</div>
       <img src='images/FreeBlend_pipeline2.png' alt="sym" width="100%">
     </div>
   </div>
@@ -82,7 +83,7 @@ Yunhan Yang\*, **Yufan Zhou\***, Yuan-Chen Guo, Zi-Xin Zou, Yukun Huang, Ying-Ti
 
 ## [FreeBlend: Advancing Concept Blending with Staged Feedback-Driven Interpolation Diffusion](https://www.arxiv.org/pdf/2502.05606)
 
-**Yufan Zhou\***, Haoyu Shen\*, Huan Wang
+**Yufan Zhou\***, Haoyu Shen\*, Huan Wang†
 
 - Proposes a novel feedback-driven latent interpolation approach for concept blending in three-stage image generation with unCLIP-based image conditions.
 - Demonstrates superior performance on both visual results and multiple benchmarks through extensive experiments.
@@ -104,8 +105,7 @@ Yunhan Yang\*, **Yufan Zhou\***, Yuan-Chen Guo, Zi-Xin Zou, Yukun Huang, Ying-Ti
 
 ## [Masked Temporal Interpolation Diffusion for Procedure Planning in Instructional Videos](https://openreview.net/forum?id=HnpDHiItd2)
 
-<!-- **Yufan Zhou**, Zhaobo Qi, Lingshuai Lin, et al. -->
-**Yufan Zhou**, Zhaobo Qi, Lingshuai Lin, Junqi Jing, Tingting Chai, Beichen Zhang, Shuhui Wang, Weigang Zhang
+**Yufan Zhou**, Zhaobo Qi†, Lingshuai Lin, Junqi Jing, Tingting Chai, Beichen Zhang, Shuhui Wang, Weigang Zhang†
 
 - Focuses on goal-directed planning using visual observations and proposes a latent space temporal interpolation module.
 - Implements masking strategies and task-adaptive proximity loss achieving SOTA performance.  
