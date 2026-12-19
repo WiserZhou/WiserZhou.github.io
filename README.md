@@ -6,7 +6,7 @@ GitHub Pages serves the root of the `main` branch directly. For a local preview,
 
 - Edit `index.html` for the profile, publications and experience. Layout and interactions live in `assets/css/home.css`, `assets/js/site.js` and `assets/js/home.js`.
 - For the local Markdown editor, use Node.js 22+, run `npm ci` and `npm run write`, then open the local URL printed in the terminal. Only `posts/*.md` is compiled by `npm run build`. Keep drafts and their pictures in the ignored `.drafts/` directory. Run the build when changing shared page elements and commit its output with the sources. See the [writing guide](docs/blog.md).
-- Each paper links to a plain file in `assets/bib/`. The citation dialog, copy button and download all use that file.
+- Each paper links to a plain file in `assets/bib/`. The citation dialog, copy button and download all use that file. See the [author credits and sources](docs/publication-credits.md) for role annotations.
 - The publication previews in `images/research/` pair muted MP4 loops with WebP stills. Use the same basename and a 16∶9 frame for both. The page plays visible previews and defaults to stills when visitors prefer reduced motion or use data saving.
 - `assets/Yufan-Zhou-CV.pdf` and `assets/English_CV.pdf` mirror the compiled English CV from the LaTeX source in the `WiserZhou/CV` repository. Copy the compiled PDF to both paths when updating it. The print layout in `assets/css/print.css` remains as a compact printable page.
 - Keep `vpt-project-page/` at this path for links in the paper. It includes the static 3D examples, comparison images and videos. Its viewer uses a local Three.js r158 bundle with OrbitControls. The distribution license is beside the bundle.
@@ -16,7 +16,7 @@ GitHub Pages serves the root of the `main` branch directly. For a local preview,
 
 The previews illustrate the methods and results below. The homepage loads the rendered videos and stills so that visitors can browse the papers without downloading 3D models.
 
-- [URA](https://arxiv.org/abs/2612.29055) compares two simulated Unitree G1 flips from `WiserZhou/ura` (`g1_360flip_before.mp4` and `g1_360flip_after.mp4`). Both clips use the same timing, with slow motion during the flip. The preview uses a shared neutral background and soft shadows.
+- [URA](https://ura-humanoid.github.io/) compares two simulated Unitree G1 flips from `WiserZhou/ura` (`g1_360flip_before.mp4` and `g1_360flip_after.mp4`). Both clips use the same timing, with slow motion during the flip. The preview uses a shared neutral background and soft shadows.
 - [VPT](https://wiserzhou.github.io/vpt-project-page/#demo) uses the LM-O watering can (example 1426). The preview follows the selected head and marks five of its 10,000 occupied-voxel correspondences.
 - [OmniPart](https://omnipart.github.io/) uses [sample 010](https://huggingface.co/datasets/omnipart/OmniPart-page-assets/tree/main/3d-models). All three views use the part displacements between the original and exploded Gaussian splats.
 - [MTID, Figure 2](https://arxiv.org/pdf/2507.03393#page=4) and the [project overview](https://yuankjing.github.io/MTID-Project-Page/) guide the animation of the temporal U-Net. The grids and pulses illustrate masked initialization, latent guidance and joint denoising. They are schematic.
